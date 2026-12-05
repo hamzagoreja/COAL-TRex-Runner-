@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="T-Rex Game/T-Rex Game.vcxproj" Id="8fd7c8c0-0f8d-4498-bea0-01538d8bf8e0" />
+</Solution>
